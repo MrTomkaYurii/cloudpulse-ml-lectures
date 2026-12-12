@@ -1,0 +1,28 @@
+# BikePulse — Лекційний Live-Coding репозиторій (ВК-03, ЧНУ, 2026–2027)
+
+Наскрізний навчальний проєкт для демонстрації на лекціях курсу **«Інженерія машинного навчання у хмарних середовищах»**.
+На відміну від лабораторного репозиторію (`cloudpulse-ml-starter` на даних NYC TLC), тут використовується паралельний компактний домен **BikePulse (прогноз тривалості та попиту міського велопрокату)** — кожна лекція запускається на проєкторі за **5–10 секунд** без спойлерів до лабораторних `# TODO`!
+
+## Карта лекційних гілок (`lec-01` → `lec-10`)
+
+| Гілка | Тема лекції | Live-Demo скрипт | Jupyter Notebook |
+|---|---|---|---|
+| `lec-01` | CRISP-ML(Q), антипатерн ноутбука, `src/` пакет, Pydantic, Time-Based CV + Bootstrap CI | `demos/lec01_antipattern_vs_clean.py` | `notebooks/lec01_walkthrough.ipynb` |
+| `lec-02` | Polars vs Pandas, Data Contracts + Quarantine DLQ, Point-in-Time `shift(1)` + Bayesian | `demos/lec02_pit_and_dlq.py` | `notebooks/lec02_walkthrough.ipynb` |
+| `lec-03` | Multi-Objective Pareto (MAE vs Latency), Split Conformal Prediction, `skops` | `demos/lec03_pareto_conformal.py` | `notebooks/lec03_walkthrough.ipynb` |
+| `lec-04` | CT Pipeline, 4-Gate Promotion Gate (Paired Bootstrap + Simpson's Paradox), UPSERT | `demos/lec04_promotion_gate.py` | `notebooks/lec04_walkthrough.ipynb` |
+| `lec-05` | Model Optimization, FastAPI Serving, TTL Cache, Little's Law Bottleneck | `demos/lec05_serving_littles_law.py` | `notebooks/lec05_walkthrough.ipynb` |
+| `lec-06` | SHA-256 Sticky Router, Shadow Fault Isolation, Canary SRM chi-square | `demos/lec06_shadow_canary_srm.py` | `notebooks/lec06_walkthrough.ipynb` |
+| `lec-07` | ML Testing Pyramid: CheckList (MFT/INV/DIR) + Security Input Fuzzing | `demos/lec07_checklist_fuzzing.py` | `notebooks/lec07_walkthrough.ipynb` |
+| `lec-08` | Observability, PSI + Domain Classifier Drift, Hysteresis + Cooldown FSM | `demos/lec08_drift_hysteresis.py` | `notebooks/lec08_walkthrough.ipynb` |
+| `lec-09` | Native TreeSHAP Local Accuracy, Slice Fairness Audit, OWASP LLM Guardrails | `demos/lec09_xai_fairness_owasp.py` | `notebooks/lec09_walkthrough.ipynb` |
+| `lec-10` | Cloud FinOps TCO Break-Even RPS, Capacity Planning, Terraform IaC & ML Test Score | `demos/lec10_finops_capacity.py` | `notebooks/lec10_walkthrough.ipynb` |
+
+## Швидкий старт на лекції
+```bash
+git clone https://github.com/MrTomkaYurii/cloudpulse-ml-lectures.git
+cd cloudpulse-ml-lectures
+uv sync
+git checkout lec-01
+uv run python demos/lec01_antipattern_vs_clean.py
+```
